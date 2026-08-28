@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser Title -->
+    <title>Watavaran | Smart Forecasts. Smarter Living.</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================
+         MAIN CONTAINER
+    ========================== -->
+
+    <div class="container">
+
+        <!-- =========================
+             HEADER
+        ========================== -->
+
+        <header>
+
+    <div class="logo">
+
+        <div class="logo-circle">🌤</div>
+
+    </div>
+
+    <h1>Watavaran</h1>
+
+    <p class="tagline">
+
+        Smart Forecasts. Smarter Living.
+
+    </p>
+
+    <div class="header-info">
+
+        <div id="date"></div>
+
+        <div id="time"></div>
+
+    </div>
+
+</header>
+
+        <!-- =========================
+             SEARCH SECTION
+        ========================== -->
+
+        <section class="search-section">
+
+            <!-- City Input -->
+
+            <input
+                type="text"
+                id="city"
+                placeholder="🔍 Enter City Name">
+
+            <!-- Search Button -->
+            <button id="locationBtn">
+
+            📍 My Location
+
+            </button>
+
+            <button id="searchBtn">
+                 Get Weather
+
+            </button>
+
+        </section>
+
+        <!-- =========================
+             WEATHER DASHBOARD
+        ========================== -->
+
+        <section class="dashboard">
+
+            <!-- ====================
+                 CARD 1
+            ===================== -->
+
+            <div class="card">
+
+                <h2>🌍 Current Weather</h2>
+
+                <div id="weatherResult">
+
+                    <p class="placeholder">
+
+                        Search for a city to view current weather.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- ====================
+                 CARD 2
+            ===================== -->
+
+            <div class="card">
+
+                <h2>📊 Weather Statistics</h2>
+
+                <div id="weatherDetails">
+
+                    <p class="placeholder">
+
+                        Weather statistics will appear here.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            
+            <!-- ====================
+                 CARD 3
+            ===================== -->
+
+            <div class="card">
+
+                <h2>💡 Smart Recommendations</h2>
+
+                <div id="suggestion">
+
+                    <p class="placeholder">
+
+                        Smart weather recommendations will appear here.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!-- =========================
+                 5-Day Forecast
+                    ========================= -->
+
+        <section class="forecast-section">
+
+              <h2>📅 5-Day Forecast</h2>
+
+             <div id="forecastContainer">
+
+         <!-- Forecast cards will appear here -->
+
+                 </div>
+
+         </section>
+
+         
+        <!--   RECENT SEARCH-->
+         <section class="recent-section">
+
+     <h2>🕒 Recent Searches</h2>
+
+     <div id="recentSearches"></div>
+
+     </section> 
+
+        <!-- =========================
+             WEATHER QUOTE
+        ========================== -->
+
+        <div id="quote">
+
+            Every forecast is an opportunity to plan better.
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+    
+</body>
+
+</html>
